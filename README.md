@@ -243,51 +243,6 @@ class DataScientist:
 
 ---
 
-### 🧭 Journey & Milestones
-
-<div align="center">
-
-```
-╔══════════════════════════════════════════════════════════════╗
-║                    TIMELINE: dapp-eng                        ║
-╚══════════════════════════════════════════════════════════════╝
-
-  2024 ──────────────────────────────────────────────────────
-
-    🏛  Enrolled in S1 Data Science at UNESA, Surabaya
-    📦  Logistics & Equipment Staff - RELOUD 2024
-          └─ 300+ participants · 5+ divisions · external vendors
-
-  2025 ──────────────────────────────────────────────────────
-
-    🏆  Top 6 Finalist - DISCO National Data Mining Competition
-          └─ XGBRegressor · 5,000+ MSME revenue prediction
-          └─ R² = 0.91 · Good performing model in competition
-
-    👨‍🏫  Teaching Assistant - Basic Programming (UNESA)
-          └─ 72 undergraduate students · 2 classes
-          └─ Weekly Python lab sessions + assignment evaluation
-
-    🎙  Event Staff & Main Moderator - ACTION 2025
-          └─ National competition (in Infographic branch)
-          └─ 150+ participants · managed competition data
-
-    🌐  Portfolio launched → dapp-eng.github.io
-
-  2026 — Goals ───────────────────────────────────────────────
-
-    [ ] Land a Data Science / ML internship or research role
-    [ ] Ship NLP & Computer Vision projects publicly
-    [ ] Deepen expertise in LLM fine-tuning & MLOps
-    [ ] Contribute actively to Indonesian AI open source
-
-╚══════════════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
 ### 💡 Currently Exploring
 
 <div align="center">
