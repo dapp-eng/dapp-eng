@@ -53,7 +53,7 @@ class DataScientist:
 - 🧪 Building projects in **ML, NLP, Signal Processing & Data Mining**
 - 🧠 Detail-oriented, analytical, and driven by data-backed decisions
 - 💬 Always open to collaborating on **research & impactful DS projects**
-- 📫 Contact me: **daffaaa175@gmail.com**
+- 📫 Contact me: **daffaahmadpangreksa@gmail.com**
 
 <br clear="right"/>
 
@@ -67,7 +67,7 @@ class DataScientist:
 [![GitHub](https://img.shields.io/badge/GitHub-dapp--eng-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dapp-eng)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/daffaahmadpangreksa)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6289687008503)
-[![Email](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daffaaa175@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daffaahmadpangreksa@gmail.com)
 
 </div>
 
