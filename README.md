@@ -15,7 +15,7 @@
 ![](https://img.shields.io/badge/Status-Open%20to%20Opportunities-00b4d8?style=flat-square&logo=circle&logoColor=white)
 ![](https://img.shields.io/badge/Focus-Data%20Science%20%26%20ML-0077b6?style=flat-square)
 ![](https://img.shields.io/badge/Based%20in-East%20Java%2C%20Indonesia%20%F0%9F%87%AE%F0%9F%87%A9-03045e?style=flat-square)
-![](https://img.shields.io/badge/GPA-3.92%20%2F%204.00-48cae4?style=flat-square)
+![](https://img.shields.io/badge/GPA-3.94%20%2F%204.00-48cae4?style=flat-square)
 
 </div>
 
@@ -31,7 +31,7 @@ class DataScientist:
         self.name       = "Daffa Ahmad Pangreksa"
         self.university = "Universitas Negeri Surabaya (UNESA)"
         self.major      = "S1 Data Science"
-        self.gpa        = 3.92
+        self.gpa        = 3.94
         self.location   = "Gresik, East Java 🇮🇩"
 
     @property
@@ -49,7 +49,7 @@ class DataScientist:
 
 <br>
 
-- 🎓 Data Science undergraduate at **UNESA** - Current GPA **3.92 / 4.00**
+- 🎓 Data Science undergraduate at **UNESA** - Current GPA **3.94 / 4.00**
 - 🧪 Building projects in **ML, NLP, Signal Processing & Data Mining**
 - 🧠 Detail-oriented, analytical, and driven by data-backed decisions
 - 💬 Always open to collaborating on **research & impactful DS projects**
